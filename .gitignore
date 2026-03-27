@@ -1,0 +1,30 @@
+# =========================
+# Karate / Maven
+# =========================
+karate-api-tests/target/
+karate-api-tests/.idea/
+karate-api-tests/*.iml
+
+# =========================
+# Playwright / Node.js
+# =========================
+playwright-ui-tests/node_modules/
+playwright-ui-tests/test-results/
+playwright-ui-tests/playwright-report/
+playwright-ui-tests/blob-report/
+# NOTE: .env is checked in for evaluation purposes with public demo credentials only
+# In production, use CI/CD secret stores instead
+# playwright-ui-tests/.env       <-- uncomment this line in real projects
+# playwright-ui-tests/.env.*
+# !playwright-ui-tests/.env.example
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
